@@ -85,7 +85,7 @@ function nombreMes(mes) {
 }
 
 function gastoDeSucursalEnMes(sucursal, mes) {
-  return GASTOS.filter((g) => g.sucursal === sucursal && g.fecha.slice(0, 7) === mes).reduce((sum, g) => sum + g.monto, 0);
+  return GASTOS.filter((g) => g.sucursal === sucursal && g.fecha.slice(0, 7) === mes && !g.no_gasto).reduce((sum, g) => sum + g.monto, 0);
 }
 
 function ingresoDeSucursalEnMes(sucursal, mes) {
