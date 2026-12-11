@@ -21,10 +21,10 @@ const RUBROS = [
   'MERCANCIA', 'NOMINA Q1', 'NOMINA Q2', 'ARRENDAMIENTO', 'IMSS', 'TELEFONO / SIN CFDI', 'COMISIONES BANCARIAS', 'SIN CFDI',
   'Comisiones de ventas', 'Papeleria y limpieza', 'Transporte y viaticos', 'Fletes y paqueteria', 'Compras de material',
   'Nomina y honorarios', 'Servicios (luz, agua, internet)', 'Mantenimiento y reparaciones', 'Otros (detallar concepto)',
-  'PAGO CAMIONETA', 'GARANTIA LEASING', 'DAZUJO (ENVIO DE DINERO)', 'EQUIPO (NO BREAK)',
+  'PAGO CAMIONETA', 'GARANTIA LEASING', 'DAZUJO (ENVIO DE DINERO)', 'EQUIPO (NO BREAK)', 'IMPUESTOS FEDERALES',
 ];
 // Conceptos que salen del banco/caja pero NO son gasto del mes (capital, garantias, traspasos entre entidades, activo fijo).
-const NO_GASTO_RUBROS = ['PAGO CAMIONETA', 'GARANTIA LEASING', 'DAZUJO (ENVIO DE DINERO)', 'EQUIPO (NO BREAK)'];
+const NO_GASTO_RUBROS = ['PAGO CAMIONETA', 'GARANTIA LEASING', 'DAZUJO (ENVIO DE DINERO)', 'EQUIPO (NO BREAK)', 'IMPUESTOS FEDERALES'];
 const FORMAS_PAGO = ['Efectivo', 'Banco', 'Tarjeta de credito'];
 // Comision sobre efectivo + tarjeta + transferencia (el credito no se comisiona).
 const COMISION_PCT = 0.015;
